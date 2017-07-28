@@ -7,7 +7,7 @@ Decays matrix
 |Primary gamma   | Content Cell  | Content Cell     |               |  fdd            |
 |Secondary gamma |     f         |               f  | f             |     df          |
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Second Header | Second Header | Second Header | 
+| ------------- | ------------- | Second Header | Second Header |  
+| Content Cell  | Content Cell  | Second Header | Second Header | 
+| Content Cell  | Content Cell  | Second Header | Second Header | 
